@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/task-manager/static/css/main.e1d0243e.css",
+    "main.js": "/task-manager/static/js/main.a5797ed3.js",
+    "static/js/453.8ed2b09e.chunk.js": "/task-manager/static/js/453.8ed2b09e.chunk.js",
+    "index.html": "/task-manager/index.html",
+    "main.e1d0243e.css.map": "/task-manager/static/css/main.e1d0243e.css.map",
+    "main.a5797ed3.js.map": "/task-manager/static/js/main.a5797ed3.js.map",
+    "453.8ed2b09e.chunk.js.map": "/task-manager/static/js/453.8ed2b09e.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e1d0243e.css",
+    "static/js/main.a5797ed3.js"
+  ]
+}
